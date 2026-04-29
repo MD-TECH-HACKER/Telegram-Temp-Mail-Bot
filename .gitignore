@@ -1,0 +1,9 @@
+.env
+stats.json
+users.json
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

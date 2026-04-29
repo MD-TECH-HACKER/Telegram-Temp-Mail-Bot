@@ -1,0 +1,14 @@
+{
+  "name": "Telegram Temp Mail Bot",
+  "description": "Generate disposable temporary email addresses directly from Telegram with auto-inbox polling.",
+  "repository": "https://github.com/MD-TECH-HACKER/Telegram-Temp-Mail-Bot",
+  "keywords": ["telegram", "bot", "temp-mail", "disposable-email", "python"],
+  "env": {
+    "BOT_TOKEN": { "description": "Bot token from @BotFather", "required": true },
+    "REQUIRED_CHANNEL": { "description": "Channel username with @ for force join", "required": false },
+    "OWNER_IDS": { "description": "Owner user IDs comma-separated", "required": true },
+    "WELCOME_VIDEO_URL": { "description": "Welcome animation URL (optional)", "required": false }
+  },
+  "formation": { "worker": { "quantity": 1, "size": "eco" } },
+  "buildpacks": [{ "url": "heroku/python" }]
+}
